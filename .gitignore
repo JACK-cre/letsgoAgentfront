@@ -1,0 +1,6 @@
+node_modules/
+.idea/
+.codeflicker/
+dist/
+.DS_Store
+

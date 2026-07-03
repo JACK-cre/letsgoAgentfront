@@ -1,0 +1,288 @@
+:root {
+  color: #172026;
+  background: #f4f6f8;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr) 300px;
+  min-height: 100vh;
+}
+
+.sidebar,
+.skills-bar {
+  background: #ffffff;
+  border-right: 1px solid #d9e1e7;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.skills-bar {
+  border-right: 0;
+  border-left: 1px solid #d9e1e7;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.brand-mark,
+.message-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #172026;
+  color: #ffffff;
+  flex: 0 0 auto;
+}
+
+.brand h1,
+.topbar h2 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.brand p,
+.profile-block small,
+.list small {
+  margin: 4px 0 0;
+  color: #607080;
+}
+
+.panel {
+  margin-bottom: 22px;
+}
+
+.panel-title,
+.eyebrow,
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-title {
+  color: #2c3a43;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.profile-block {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+pre {
+  white-space: pre-wrap;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #d9e1e7;
+  border-radius: 8px;
+  background: #f8fafb;
+  color: #34444f;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.list-item,
+.skill-card {
+  border: 1px solid #d9e1e7;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.list-item span,
+.skill-card span,
+.skill-badge,
+.eyebrow {
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.list-item p,
+.skill-card p,
+.bubble p {
+  margin: 6px 0 0;
+  line-height: 1.6;
+}
+
+.workspace {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+  border-bottom: 1px solid #d9e1e7;
+  background: #fbfcfd;
+}
+
+.status-pill {
+  border: 1px solid #b9c7d0;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: #ffffff;
+  color: #34444f;
+  white-space: nowrap;
+}
+
+.chat-area {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  overflow-y: auto;
+}
+
+.message {
+  display: flex;
+  gap: 12px;
+  max-width: 780px;
+}
+
+.message.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message.user .message-icon {
+  background: #0f766e;
+}
+
+.bubble {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #d9e1e7;
+}
+
+.message.user .bubble {
+  color: #ffffff;
+  background: #0f766e;
+  border-color: #0f766e;
+}
+
+.message.user .skill-badge {
+  color: #c8fff6;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 28px;
+  border-top: 1px solid #d9e1e7;
+  background: #ffffff;
+}
+
+.composer input {
+  width: 100%;
+  border: 1px solid #b9c7d0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  outline: none;
+}
+
+.composer input:focus {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+
+.composer button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: #172026;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.composer button:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+.skill-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.skill-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 1080px) {
+  .app-shell {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+
+  .skills-bar {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #d9e1e7;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .messages,
+  .composer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
